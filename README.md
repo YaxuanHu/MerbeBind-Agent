@@ -53,7 +53,7 @@ MerbeBind-Agent/
 │   ├── test2csv.py               # FASTA parser with ID normalization
 │   ├── preprocess.py             # Data preprocessing helper
 │   └── WeightedRandomSampler.py  # Class-balanced sampler
-├── SaProt_env.yml                # Conda environment specification
+├── environment.yml               # Conda environment specification
 ├── .gitignore
 ├── LICENSE
 └── README.md
@@ -65,8 +65,8 @@ MerbeBind-Agent/
 
 ### Option 1: Conda environment (recommended)
 ```bash
-conda env create -f SaProt_env.yml
-conda activate SaProt
+conda env create -f environment.yml
+conda activate merbebind
 ```
 
 ### Option 2: Pip

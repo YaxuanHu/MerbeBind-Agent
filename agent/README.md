@@ -22,10 +22,10 @@
 ## 2. 运行环境
 
 ```bash
-conda activate SaProt        # 用户指定的执行环境（torch 1.13.1 / pl 1.8.3）
+conda activate merbebind     # 推荐的执行环境（torch 1.13.1 / pl 1.8.3）
 ```
 
-依赖（SaProt 环境已具备）：`torch, pytorch_lightning, transformers, pandas, scikit-learn, numpy, biopython`。
+依赖（`environment.yml` 已包含）：`torch, pytorch_lightning, transformers, pandas, scikit-learn, numpy, biopython`。
 - ESM2 权重：默认从 HuggingFace 自动加载 `facebook/esm2_t33_650M_UR50D`（也可通过环境变量 `ESM2_WEIGHTS` 指定本地路径）
 - 默认 checkpoint：`weight/best_aff.ckpt`（可通过环境变量 `MERBECO_CHECKPOINT` 或 `--checkpoint` 指定）
 - GPU：单卡即可（embedding 生成与推理都走单卡）。用 `CUDA_VISIBLE_DEVICES` 指定空闲卡。
@@ -39,7 +39,7 @@ conda activate SaProt        # 用户指定的执行环境（torch 1.13.1 / pl 1
 ### 3.1 命令行（CLI）
 
 ```bash
-conda activate SaProt
+conda activate merbebind
 cd agent
 export CUDA_VISIBLE_DEVICES=1
 python cli.py --input examples/demo_candidates.csv --task both --output_dir ../eval_results/run1

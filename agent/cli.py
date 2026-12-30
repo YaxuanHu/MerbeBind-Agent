@@ -2,7 +2,7 @@
 cli.py —— 命令行入口
 
 用法：
-    conda activate SaProt
+    conda activate merbebind
     cd agent
     python cli.py --input my_candidates.fasta --task both --output_dir ../eval_results/run1
 

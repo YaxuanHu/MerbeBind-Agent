@@ -1,4 +1,4 @@
-name: SaProt
+name: merbebind
 channels:
   - defaults
 dependencies:

@@ -10,7 +10,7 @@ Claude Code / Claude Desktop 等客户端，用户即可用自然语言触发真
 
 注册示例（Claude Code）：
     claude mcp add ppi-agent -- python /abs/path/to/agent/mcp_server.py
-（请确保用的是装了 mcp 且能 import 模型依赖的环境，通常是 SaProt）
+（请确保用的是装了 mcp 且能 import 模型依赖的环境，如 merbebind）
 """
 
 import os
