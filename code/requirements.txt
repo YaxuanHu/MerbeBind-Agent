@@ -1,0 +1,6 @@
+# Core dependencies for rbd_only_trainer.py
+pytorch-lightning==2.2.0
+torch==2.5.1
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.4.0

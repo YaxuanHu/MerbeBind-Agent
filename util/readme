@@ -1,0 +1,6 @@
+preprocess.py 预处理数据，id,label,aff
+test2csv.py 把序列处理成csv
+WeightedRandomSampler.py 加权重采样
+generate_embedding.py 生成esm特征
+
+

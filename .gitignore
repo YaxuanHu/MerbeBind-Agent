@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Model weights, embeddings & large data artifacts
+*.ckpt
+!weight/best_aff.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.npy
+*.npz
+all_embedding/
+weight/*
+!weight/best_aff.ckpt
+
+# Logs & experiment outputs
+log/
+logs/
+lightning_logs/
+eval_results/
+wandb/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
